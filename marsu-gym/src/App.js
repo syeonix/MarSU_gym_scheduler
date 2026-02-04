@@ -38,11 +38,15 @@ import {
 } from 'firebase/auth';
 
 // Firebase Configuration from environment
-const firebaseConfig = JSON.parse(__firebase_config);
-const app = initializeApp(firebaseConfig);
-const auth = getAuth(app);
-const db = getFirestore(app);
-const appId = typeof __app_id !== 'undefined' ? __app_id : 'marsu-gym-scheduler';
+const firebaseConfig = {
+  apiKey: "AIzaSyByGT0UUHH0_MxpLpEMnQSzE6P1uy3m-AI",
+  authDomain: "marsugymnasium.firebaseapp.com",
+  projectId: "marsugymnasium",
+  storageBucket: "marsugymnasium.firebasestorage.app",
+  messagingSenderId: "787393059301",
+  appId: "1:787393059301:web:499d3e8f3b81177efbf70c",
+  measurementId: "G-7VLE47CC30"
+};
 
 const DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
 const CATEGORIES = [
